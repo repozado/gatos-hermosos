@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://repozado.github.io/gatos-hermosos/sitemap.xml

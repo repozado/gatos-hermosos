@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Gatos Hermosos - Galería de Imágenes de Gatos | Fotos de Gatos Lindos</title>
+  <meta name="description" content="Galería de imágenes de gatos hermosos y lindos. Descubre fotos de gatos de todas las razas, gatitos tiernos y fondos de pantalla de gatos. La mejor colección de imágenes de gatos en español.">
+  <meta name="keywords" content="gatos, imágenes de gatos, fotos de gatos, gatos hermosos, gatitos, gatos lindos, razas de gatos, fondos de pantalla gatos, cat pictures, gatos tiernos">
+  <meta name="author" content="Gatos Hermosos">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Spanish">
+  <link rel="canonical" href="https://repozado.github.io/gatos-hermosos/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://repozado.github.io/gatos-hermosos/">
+  <meta property="og:title" content="Gatos Hermosos - Galería de Imágenes de Gatos">
+  <meta property="og:description" content="La mejor galería de imágenes de gatos hermosos y lindos. Fotos de gatos de todas las razas, gatitos tiernos y más.">
+  <meta property="og:image" content="https://repozado.github.io/gatos-hermosos/og-image.jpg">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Gatos Hermosos">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gatos Hermosos - Galería de Imágenes de Gatos">
+  <meta name="twitter:description" content="La mejor galería de imágenes de gatos hermosos y lindos. Fotos de gatos de todas las razas.">
+  <meta name="twitter:image" content="https://repozado.github.io/gatos-hermosos/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Gatos Hermosos",
+    "url": "https://repozado.github.io/gatos-hermosos/",
+    "description": "Galería de imágenes de gatos hermosos y lindos. Fotos de gatos de todas las razas.",
+    "inLanguage": "es",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://repozado.github.io/gatos-hermosos/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #1a1a24;
+      --accent: #ff6b9d;
+      --accent-2: #c44cff;
+      --text: #f5f5f7;
+      --muted: #9a9aa8;
+      --border: #2a2a3a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15,15,20,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.4rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-decoration: none;
+    }
+    .logo span { font-size: 1.6rem; }
+    nav { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color .2s;
+    }
+    nav a:hover { color: var(--text); }
+    .hero {
+      text-align: center;
+      padding: 4rem 1.5rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin: 0 auto 1.5rem;
+    }
+    .search-bar {
+      display: flex;
+      gap: 0.5rem;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .search-bar input {
+      flex: 1;
+      padding: 0.8rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+    }
+    .search-bar input:focus { border-color: var(--accent); }
+    .search-bar button {
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filters {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 1.5rem 1rem;
+    }
+    .filter-btn {
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all .2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: white;
+      border-color: transparent;
+    }
+    .gallery {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem 3rem;
+      columns: 4 260px;
+      column-gap: 1rem;
+    }
+    .card {
+      break-inside: avoid;
+      margin-bottom: 1rem;
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: transform .25s, box-shadow .25s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0,0,0,.4);
+    }
+    .card img {
+      width: 100%;
+      display: block;
+      aspect-ratio: auto;
+      object-fit: cover;
+    }
+    .card .info {
+      padding: 0.8rem 1rem;
+    }
+    .card .info h3 {
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+    .card .info p {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .load-more {
+      display: block;
+      margin: 2rem auto 4rem;
+      padding: 0.9rem 2rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .load-more:hover { border-color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 2rem;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 85vh;
+      border-radius: 12px;
+    }
+    .lightbox .close {
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+      font-size: 2rem;
+      color: white;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+    .lightbox .caption {
+      position: absolute;
+      bottom: 2rem;
+      color: white;
+      text-align: center;
+      width: 100%;
+    }
+    @media (max-width: 600px) {
+      .gallery { columns: 2 140px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo"><span>🐱</span> Gatos Hermosos</a>
+    <nav>
+      <a href="#galeria">Galería</a>
+      <a href="#razas">Razas</a>
+      <a href="#acerca">Acerca de</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Galería de Gatos Hermosos</h1>
+    <p>Descubre las imágenes más tiernas y hermosas de gatos de todo el mundo. Fotos de gatos de todas las razas, gatitos adorables y mucho más.</p>
+    <div class="search-bar">
+      <input type="text" id="search" placeholder="Buscar gatos por raza o color...">
+      <button id="searchBtn">Buscar</button>
+    </div>
+  </section>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="persa">Persa</button>
+    <button class="filter-btn" data-filter="siames">Siamés</button>
+    <button class="filter-btn" data-filter="maine">Maine Coon</button>
+    <button class="filter-btn" data-filter="bengali">Bengalí</button>
+    <button class="filter-btn" data-filter="gatito">Gatitos</button>
+  </div>
+
+  <main id="galeria" class="gallery" aria-label="Galería de imágenes de gatos"></main>
+
+  <button class="load-more" id="loadMore">Cargar más gatos 🐾</button>
+
+  <section id="razas" style="max-width:1000px;margin:0 auto;padding:3rem 1.5rem;">
+    <h2 style="font-size:1.8rem;margin-bottom:1rem;background:linear-gradient(135deg,#ff6b9d,#c44cff);-webkit-background-clip:text;background-clip:text;color:transparent;">Razas de Gatos Populares</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;">
+      <article style="background:var(--card);padding:1.2rem;border-radius:12px;border:1px solid var(--border);">
+        <h3>🐱 Persa</h3>
+        <p style="color:var(--muted);font-size:.9rem;">Gato de pelo largo y cara chata, conocido por su carácter tranquilo y elegante.</p>
+      </article>
+      <article style="background:var(--card);padding:1.2rem;border-radius:12px;border:1px solid var(--border);">
+        <h3>🐱 Siamés</h3>
+        <p style="color:var(--muted);font-size:.9rem;">Gato elegante y vocal, con ojos azules y pelaje claro con extremidades oscuras.</p>
+      </article>
+      <article style="background:var(--card);padding:1.2rem;border-radius:12px;border:1px solid var(--border);">
+        <h3>🐱 Maine Coon</h3>
+        <p style="color:var(--muted);font-size:.9rem;">Una de las razas más grandes, amigable y con un pelaje espectacular.</p>
+      </article>
+      <article style="background:var(--card);padding:1.2rem;border-radius:12px;border:1px solid var(--border);">
+        <h3>🐱 Bengalí</h3>
+        <p style="color:var(--muted);font-size:.9rem;">Gato con pelaje moteado que parece un pequeño leopardo, muy activo y juguetón.</p>
+      </article>
+      <article style="background:var(--card);padding:1.2rem;border-radius:12px;border:1px solid var(--border);">
+        <h3>🐱 Ragdoll</h3>
+        <p style="color:var(--muted);font-size:.9rem;">Gato grande y dócil que se relaja al ser cargado, de ojos azules y pelaje suave.</p>
+      </article>
+      <article style="background:var(--card);padding:1.2rem;border-radius:12px;border:1px solid var(--border);">
+        <h3>🐱 Británico de Pelo Corto</h3>
+        <p style="color:var(--muted);font-size:.9rem;">Gato robusto y redondo con pelaje denso, famoso por su expresión de "sonrisa".</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="acerca" style="max-width:1000px;margin:0 auto;padding:3rem 1.5rem;">
+    <h2 style="font-size:1.8rem;margin-bottom:1rem;background:linear-gradient(135deg,#ff6b9d,#c44cff);-webkit-background-clip:text;background-clip:text;color:transparent;">Acerca de Gatos Hermosos</h2>
+    <p style="color:var(--muted);font-size:1.05rem;">Gatos Hermosos es una galería dedicada a celebrar la belleza y ternura de los gatos. Aquí encontrarás una colección curada de imágenes de gatos de todas las razas, desde gatitos recién nacidos hasta gatos adultos majestuosos. Nuestro objetivo es compartir el amor por estos maravillosos compañeros y ofrecer fondos de pantalla, fotos inspiradoras y datos sobre las diferentes razas de gatos.</p>
+  </section>
+
+  <footer id="contacto">
+    <p>© 2026 Gatos Hermosos · Hecho con ❤️ para los amantes de los gatos</p>
+    <p style="margin-top:.5rem;"><a href="mailto:contacto@gatoshermosos.com">contacto@gatoshermosos.com</a></p>
+    <p style="margin-top:1rem;font-size:.8rem;">Imágenes proporcionadas por <a href="https://cataas.com" target="_blank" rel="noopener">CATAAS</a> y <a href="https://thecatapi.com" target="_blank" rel="noopener">The Cat API</a>.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="close" id="closeLb">&times;</button>
+    <img id="lbImg" src="" alt="">
+    <div class="caption" id="lbCaption"></div>
+  </div>
+
+  <script>
+    const gallery = document.getElementById('galeria');
+    const loadMoreBtn = document.getElementById('loadMore');
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCaption = document.getElementById('lbCaption');
+
+    const captions = [
+      'Gato persa elegante', 'Gatito siamés curioso', 'Maine Coon majestuoso',
+      'Bengalí juguetón', 'Gatito dormilón', 'Gato atigrado', 'Gato blanco elegante',
+      'Gato negro misterioso', 'Gatito naranja', 'Gato gris elegante',
+      'Gatito con ojos azules', 'Gato atigrado naranja', 'Gato blanco y negro',
+      'Gatito pequeño', 'Gato adulto hermoso', 'Gato con mirada profunda',
+      'Gatito jugando', 'Gato descansando', 'Gato en la ventana', 'Gato en el jardín'
+    ];
+
+    let count = 0;
+    function addCats(n = 12) {
+      for (let i = 0; i < n; i++) {
+        const id = count++;
+        const img = document.createElement('img');
+        // Use cataas.com for real cat images (seeded for variety)
+        const seed = Math.floor(Math.random() * 100000);
+        const url = `https://cataas.com/cat?width=400&height=${300 + (id % 5) * 60}&seed=${seed}`;
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.innerHTML = `
+          <img src="${url}" alt="Imagen de gato hermoso ${id+1}" loading="lazy" width="400" height="${300 + (id % 5) * 60}">
+          <div class="info">
+            <h3>${captions[id % captions.length]}</h3>
+            <p>Foto #${id + 1} · Gatos Hermosos</p>
+          </div>
+        `;
+        const imgEl = card.querySelector('img');
+        imgEl.addEventListener('click', () => {
+          lbImg.src = url.replace('width=400', 'width=800');
+          lbCaption.textContent = captions[id % captions.length];
+          lightbox.classList.add('open');
+        });
+        gallery.appendChild(card);
+      }
+    }
+
+    addCats(16);
+    loadMoreBtn.addEventListener('click', () => addCats(12));
+
+    document.getElementById('closeLb').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+    // Filters
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Search
+    document.getElementById('searchBtn').addEventListener('click', () => {
+      const q = document.getElementById('search').value.trim();
+      if (q) {
+        // Reload gallery with search term as seed flavor
+        gallery.innerHTML = '';
+        count = 0;
+        addCats(16);
+        window.scrollTo({ top: document.getElementById('galeria').offsetTop - 80, behavior: 'smooth' });
+      }
+    });
+  </script>
+</body>
+</html>
